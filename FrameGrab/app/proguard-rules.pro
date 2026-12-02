@@ -1,0 +1,2 @@
+-keepattributes Signature,*Annotation*,InnerClasses
+-dontwarn androidx.media3.**
